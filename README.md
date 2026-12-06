@@ -8,7 +8,7 @@
 [![Open Issues](https://img.shields.io/github/issues/ximimoments/katifetch?style=for-the-badge&logo=bug&label=Issues)](https://github.com/ximimoments/katifetch/issues)
 [![Last Commit](https://img.shields.io/github/last-commit/ximimoments/katifetch?style=for-the-badge&logo=git&label=Last%20Commit)](https://github.com/ximimoments/katifetch/commits/main)
 
-[![Packaging status](https://repology.org/badge/vertical-allrepos/katifetch.svg)](https://repology.org/project/katifetch/versions) No COPR :(
+[![Packaging status](https://repology.org/badge/vertical-allrepos/katifetch.svg)](https://repology.org/project/katifetch/versions) COPR:13.1
 
 *Disclaimer: Katifetch is an independent project and is not affiliated with, endorsed by, or sponsored by any Linux distribution or organization, including but not limited to the Fedora Project™, Red Hat™, or Valve™. All trademarks, logos, and names (e.g., Fedora™, Bazzite™, Steam Deck™, COPR™) are the property of their respective owners and are used solely for identification and compatibility purposes.*
 
@@ -200,10 +200,12 @@ sudo ./uninstall_katifetch.sh
 
 #
 
-# Katifetch For Windows editions
 
 
-If you're on Windows, you can use the PowerShell version of Katifetch.
+# Katifetch For Windows 11
+
+
+If you're on Windows 11, you can use the PowerShell version of Katifetch.
 
 ![Screenshot](https://raw.githubusercontent.com/ximimoments/katifetch/main/screenshots/katifetchforwindowsedition.png)
 
@@ -211,11 +213,11 @@ If you're on Windows, you can use the PowerShell version of Katifetch.
 
 # 🎥 Katifetch Video Demo for Windows
 
-📹 See how Katifetch looks on Windows (PowerShell):
+📹 See how Katifetch looks on Windows 11 (PowerShell):
 
 [![Watch the demo](https://img.youtube.com/vi/Y01yuxDgzY4/0.jpg)](https://www.youtube.com/watch?v=Y01yuxDgzY4)
 
-## 📦 Installation (Windows)
+## 📦 Installation (Windows 11)
 
 ```powershell
 git clone https://github.com/ximimoments/katifetch.git
@@ -224,12 +226,12 @@ cd katifetchforwindowsedition
 powershell -ExecutionPolicy Bypass -File .\install.ps1
 ```
 
-## 🔄 Update (Windows)
+## 🔄 Update (Windows 11)
 
 ```powershell
 powershell -ExecutionPolicy Bypass -File .\katifetch-update.ps1
 ```
-## 🧼 Uninstall (Windows)
+## 🧼 Uninstall (Windows 11)
 
 ```powershell
 powershell -ExecutionPolicy Bypass -File .\uninstall.ps1
@@ -269,12 +271,119 @@ To update Katifetch, run:
 update.bat
 ```
 
-🧼 Uninstall (Windows 10)
+## 🧼 Uninstall (Windows 10)
 
 To uninstall Katifetch, run:
 
 ```cmd
 uninstall.bat
+```
+## And enjoy using Katifetch on Windows 10 edition!
+
+# Katifetch For Windows 1.0
+
+<img width="643" height="354" alt="imagen" src="https://github.com/user-attachments/assets/2fd8f653-ee64-447b-abc0-613a6bd76cd2" />
+
+#### I know this might sound crazy, but I tried to make my own version of Katifetch for Windows 1.0. It's rather minimalist because it's not like the transition from Windows XP to Windows 11 where everything is accessible through PowerShell. In this version, I had to use what was available in that version. It's somewhat limited, but the downside, the one I didn't like, is that I was going to use KATIFETCH.BAT, but its limit is 7 characters, so you'll have to use KATIFET.BAT instead.
+
+> And don't confuse Windows 1.0 with Windows 10; version 1.0 has a period in the number, and the other doesn't.
+
+is tiny the guide for install this soo,
+
+##  📦 Installation (Windows 1.0)
+
+#### you have to make a file called
+
+## KATIFET.BAT
+the code (you have to write this a hand bcz you can't copy and paste on old windows, or on usb, idk)
+
+```BAT
+@echo off
+cls
+
+echo -----------------------------
+echo        Katifetch
+echo -----------------------------
+echo.
+
+echo OS:
+ver
+echo.
+
+echo Kernel:
+echo MS-DOS
+echo.
+
+echo Date:
+echo N/A
+echo.
+
+echo Shell:
+echo COMMAND.COM
+echo.
+```
+
+## 🔄 Update (Windows 1.0)
+
+### Idk, but if you want, you could improve the version and update it. And if you want, send the code to the official Katifetch Discord server and we'll add it to the next update :3. And if you want to wait to update, no problem.
+
+## 🧼 Uninstall (Windows 1.0)
+### Just remove the file of the code erasing all
+
+## And enjoy using Katifetch on Windows 1.0 edition! (or in your retro pc with this version)
+
+# Katifetch For Chocolatey (https://community.chocolatey.org/packages/katifetch)
+
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/e93b30f3-6563-45eb-99eb-2bb397cdfa6b" />
+
+##  📦 Installation (Chocolatey repo)
+
+```cmd
+choco install katifetch
+```
+
+## 🔄 Update (Chocolatey repo)
+
+```cmd
+choco upgrade katifetch
+```
+
+## 🧼 Uninstall (Chocolatey repo)
+
+```cmd
+choco uninstall katifetch
+```
+## And enjoy using Katifetch on Chocolatey (Windows repos)!
+
+# Katifetch For Haiku/BeOS
+
+## Normal
+[![screenshot5.png](https://i.postimg.cc/Y0xqmtT4/screenshot5.png)](https://postimg.cc/5Q6MhW41)
+
+## Small
+
+[![screenshot6.png](https://i.postimg.cc/DZk2jWTx/screenshot6.png)](https://postimg.cc/R3d5qZqt)
+
+##  📦 Installation (Haiku/BeOS)
+
+```haiku terminal
+chmod +x install.sh
+./install.sh
+```
+
+### Same chmod command of linux but on Haiku or BeOS
+
+##  🔄 Update (Haiku/BeOS)
+
+update katifetch for haiku here (source code bcz yea, idk what put here and is no updater for haiku)
+
+https://github.com/ximimoments/katifetch/archive/refs/heads/main.zip
+
+## 🧼 Uninstall (Haiku/BeOS)
+
+```haiku terminal
+chmod +x uninstall_haiku.sh
+./uninstall_haiku.sh
 ```
 
 # Katifetch for macOS
@@ -664,7 +773,7 @@ Reboot.
 And Enjoy Katifetch on grub!!!
 #
 
-# 🧡 Katifetch for Ubuntu 10.04
+# Katifetch for Ubuntu 10.04
 
 Minimal version of Katifetch designed exclusively for legacy systems like Ubuntu 10.04 LTS.
 
@@ -675,8 +784,8 @@ Minimal version of Katifetch designed exclusively for legacy systems like Ubuntu
 ## 📦 Installation
 
 ```bash
-git clone https://github.com/ximimoments/katifetchubuntu10.04.git
-cd katifetchubuntu10.04
+git clone https://github.com/ximimoments/katifetch.git
+cd katifetch/katifetchubuntu10.04
 chmod +x install.sh
 sudo ./install.sh
 ```
@@ -907,7 +1016,14 @@ folloe Katifetch for updates, demos & more:
 
 👥 Join our Reddit Community!
 
+# Old Subbreddit (my main reddit account was banned btw)
+
 <img src="https://raw.githubusercontent.com/ximimoments/katifetch/main/screenshots/whatsup.jpg" width="287" />
+
+# New Subbreddit
+
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/0c24b12d-9aed-4151-9cac-7e6cdf04d45f" />
+
 
 Got feedback? Want to share your setup or ask something?
 You're welcome in the official Katifetch subreddit:

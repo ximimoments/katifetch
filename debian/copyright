@@ -1,11 +1,11 @@
 Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
 Upstream-Name: katifetch
-Upstream-Contact: Valentino Martinez <katifetchs@gmail.com>
+Upstream-Contact: ximimoments <katifetchs@gmail.com>
 Source: https://github.com/ximimoments/katifetch
 
 Files: *
 Copyright: 2015-2021 Dylan Araps
-Copyright: 2025-2026 Valentino Martinez
+Copyright: 2025-2026 ximimoments
 License: MIT
 
 License: MIT
