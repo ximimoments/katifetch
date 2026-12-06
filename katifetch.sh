@@ -8,7 +8,8 @@
 #
 # The MIT License (MIT)
 #
-# Copyright (c) 2025-2025 ximimoments
+# Copyright (c) 2015-2021 Dylan Araps
+# Copyright (c) 2025-2026 ximimoments
 #
 # Permission is hereby granted, free of charge, to any person obtaining a copy
 # of this software and associated documentation files (the "Software"), to deal
