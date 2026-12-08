@@ -51,6 +51,10 @@ See more Unreleases edition from different operating systems here:
 | **Android TV (Termux)**         | ✅     | Runs in Termux with Android logo                |
 | **Fedora (COPR repo)**          | ✅     | Installable via [COPR](https://copr.fedorainfracloud.org/coprs/ximios/katifetch/) |
 | **Ubuntu/Debian (.deb)**        | ✅     | Official `.deb` package available — easy install                     |
+| **Chocolatey**        | ✅     | Installable via ```choco install katifetch```                   |
+| **Tur (Termux User Repository)**        | ✅     | Installable via ```pkg install tur-repo -y && pkg install katifetch -y```                   |
+| **AerynOS**        | ✅     | Installable via ```sudo moss install katifetch```                   |
+| **Alt Sisyphus**        | ✅     | Installable via ```apt-get install katifetch``` (yeah is strange but is a mod of apt debian)                   |
 | **Ubuntu 10.04**                | ✅     | Basic Bash script support with colored logo                          |
 | **Arch Linux (AUR)**           | ✅     | Available in the Arch User Repository — install via yay or other AUR helpers |
 | **BSD (FreeBSD / OpenBSD / NetBSD / DragonFly / Unknown BSD)**           | ✅     | Bash edition with full color logos, installer, uninstaller, updater |
@@ -969,6 +973,8 @@ Stay lightweight, stay minimal. 🐧
 ## 🐧 Tested Environments
 
 -    ✅ Arch container *(systemd-nspawn, podman, toolbox, etc.)*
+-    ✅ Arch Linux Only
+-    ✅ Fork of Arch Linux
 
 #
 
