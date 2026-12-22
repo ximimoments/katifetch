@@ -14,6 +14,8 @@
 
 *Katifetch is also not affiliated with, endorsed by, or sponsored by any BSD project, including but not limited to FreeBSD™, OpenBSD™, NetBSD™, or DragonFlyBSD™. The BSD logos (such as the FreeBSD demon or other ASCII BSD logos) are the property of their respective owners and are used in Katifetch only for identification and compatibility purposes.*
 
+## NOTE: from the 1.4 beta 18 to the 1.4 beta 19, Katifetch will not be a [Neofetch](https://github.com/dylanaraps/neofetch) fork anymore, Katifetch will be independent, because will be made it in [Rust](https://rust-lang.org/). see more in [The official blog of Katifetch](https://katifetch.pages.dev/blog)
+
 **Katifetch** is a customizable system information tool written in Bash, inspired by [Neofetch](https://github.com/dylanaraps/neofetch). It supports themes, ASCII logos for many Linux distributions and BSD distributions, and user configuration via `~/.katifetchrc`.
 
 ![Screenshot](https://raw.githubusercontent.com/ximimoments/katifetch/main/screenshots/dsadsafg.png)
